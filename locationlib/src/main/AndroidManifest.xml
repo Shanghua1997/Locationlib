@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- 声明库内的选点 Activity -->
+        <activity
+            android:name="com.example.locationlib.ui.SelectLocationActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <!-- 注意：高德的 api key 建议由宿主在 app manifest 中声明（不要在库 Manifest 中硬编码） -->
+    </application>
+</manifest>
